@@ -2,6 +2,10 @@
 
 A React spreadsheet grid for Task 2. It supports direct cell entry, formulas, dependency updates, error handling, circular reference detection, and undo/redo.
 
+## Live Demo
+
+[Open the deployed app](https://spreadsheet-engine-8wnvsrnnk-jay-kumar-sharmas-projects.vercel.app)
+
 ## Features
 
 - 10 x 10 editable grid labeled A-J and 1-10.
